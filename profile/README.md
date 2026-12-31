@@ -1,25 +1,23 @@
-<div align="center">
+![KRRKN — Web, Applications and Games | تطوير الويب والتطبيقات والألعاب](https://raw.githubusercontent.com/Krrken-Team/.github/main/profile/cover.png)
 
-# Kraken Team
+## Kraken Team
 
-**Web Development &nbsp; / &nbsp; Applications &nbsp; / &nbsp; Game Development**
+We bring developers together through workshops and shared software projects. Our teams work on web platforms, applications and games, taking ideas from a first prototype to a version others can try.
 
-We build software for the browser, the device and the player.
+<div dir="rtl" lang="ar">
+
+نجمع المطوّرين في ورش عمل ومشاريع برمجية مشتركة. نبدأ بفكرة، ونبني نموذجًا أوليًا، ثم نطوّره بالتجربة ومراجعة الكود حتى يصبح جاهزًا للاستخدام.
 
 </div>
 
----
+### Engineering teams · فرق التطوير
 
-### What we build
+| Team | What we build | مجال العمل |
+| :--- | :--- | ---: |
+| **Web** | Responsive websites and web services | المواقع وخدمات الويب |
+| **Applications** | Applications that simplify everyday tasks | تطبيقات تُسهّل المهام اليومية |
+| **Game Development** | Playable prototypes and interactive experiences | نماذج ألعاب وتجارب تفاعلية |
 
-| Discipline | Focus |
-| :--- | :--- |
-| **Web** | Responsive websites and web platforms, from the first page to the services behind it. |
-| **Applications** | Tools that help people complete everyday tasks with fewer steps. |
-| **Games** | Playable prototypes and interactive worlds, with a focus on controls, mechanics and feedback. |
+### Project resources · موارد المشاريع
 
-### How we work
-
-We start with a task someone wants to complete or a mechanic we want to test. We build a small working version, try it out and use the feedback to decide what changes next.
-
-[Browse public repositories](https://github.com/orgs/Krrken-Team/repositories) &nbsp; · &nbsp; [View project templates](https://github.com/Krrken-Team/.github/tree/main/.github)
+[Public repositories](https://github.com/orgs/Krrken-Team/repositories?type=public) &nbsp; · &nbsp; [Bug report](https://github.com/Krrken-Team/.github/blob/main/.github/ISSUE_TEMPLATE/bug.md) &nbsp; · &nbsp; [Feature proposal](https://github.com/Krrken-Team/.github/blob/main/.github/ISSUE_TEMPLATE/feature.md) &nbsp; · &nbsp; [Code review checklist](https://github.com/Krrken-Team/.github/blob/main/.github/PULL_REQUEST_TEMPLATE.md)
